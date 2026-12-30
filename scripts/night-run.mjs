@@ -1,9 +1,9 @@
 import {writeFileSync} from 'node:fs';
 export function renderTrain(weeks) {
- const rows=weeks.slice(-53);
+ const rows=weeks;
  const colors=['#162850','#244fa8','#187fdf','#3fbfee','#88fff2'];
  const cells=rows.map(({contributionDays:days},i)=>{
-   const x=11+i*16;
+   const x=11+i*(weeks.length>53?15.6:16);
    return days.map(({date,contributionCount:n})=>{
     const y=12+new Date(date).getUTCDay()*16;
     const level=n===0?0:n<=2?1:n<=4?2:n<=7?3:4;
@@ -12,7 +12,7 @@ export function renderTrain(weeks) {
  }).join('\n');
  const cars=Array.from({length:4},(_,i)=>`<g transform="translate(${i*76} 0)"><path d="M0 0H71V3H74V20H0Z" fill="#a6c7f5"/><path fill="#296ad2" d="M0 14H74V18H0Z"/><path fill="#102452" d="M0 3H74V13H0Z"/>${Array.from({length:6},(_,k)=>`<rect x="${k*12+3}" y="5" width="8" height="6" fill="${(k+i)%4?'#ffe6aa':'#4178bc'}"/>`).join('')}<path d="M5 20H17V23H5ZM55 20H67V23H55Z" fill="#506daa"/></g>`).join('');
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="864" height="176" viewBox="0 0 864 176" role="img">
-<title>Kaizen night line · one square per day, one column per week</title>
+<title>Kaizen night line · ${weeks[0].contributionDays[0].date.slice(0,4)} year to date</title>
 <style>.train{animation:run 15s linear infinite;transform:translate(257px,134px)}@keyframes run{from{transform:translate(-365px,134px)}to{transform:translate(890px,134px)}}@media(prefers-reduced-motion:reduce){.train{animation:none}}</style>
 <defs><clipPath id="edge"><rect width="864" height="176" rx="10"/></clipPath></defs>
 <g clip-path="url(#edge)">

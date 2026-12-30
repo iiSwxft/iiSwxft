@@ -39,6 +39,6 @@ I redesigned XO’s Windows workspace and fixed the desktop preview so you can s
 
 ### GitHub activity
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub contributions and active days over the last year, plus the last 16 weeks of activity">
+<img src="./assets/activity.svg" width="100%" alt="GitHub contributions, active days and weekly totals since January 1">
 
-<img src="./assets/night-run.svg" width="100%" alt="A pixel train crossing the past year of GitHub contributions. Each column represents one week.">
+<img src="./assets/night-run.svg" width="100%" alt="A pixel train crossing this year’s GitHub contributions. Each column represents one week.">
