@@ -34,7 +34,7 @@ I redesigned XO’s Windows workspace and fixed the desktop preview so you can s
 ### Toolbox
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=rust,go,ts,js,python,nodejs,git,docker,linux,windows&amp;perline=10&amp;theme=dark" width="78%" alt="Rust, Go, TypeScript, JavaScript, Python, Node.js, Git, Docker, Linux and Windows">
+<img src="https://skillicons.dev/icons?i=rust,go,ts,js,python,nodejs,git,docker,linux,windows&amp;perline=10&amp;theme=dark" width="100%" alt="Rust, Go, TypeScript, JavaScript, Python, Node.js, Git, Docker, Linux and Windows">
 </p>
 
 ### GitHub activity
