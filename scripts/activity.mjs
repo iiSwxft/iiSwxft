@@ -1,5 +1,6 @@
 import {execFileSync} from 'node:child_process';
 import {writeFileSync} from 'node:fs';
+import {renderTrain} from './night-run.mjs';
 
 const query = `query {
   user(login: "iiSwxft") {
@@ -15,6 +16,7 @@ const {data} = JSON.parse(execFileSync('gh', ['api','graphql','-f','query=' + qu
 const {totalContributions, weeks} = data.user.contributionsCollection.contributionCalendar;
 const days = weeks.flatMap(w => w.contributionDays);
 if (days.length < 360 || !Number.isSafeInteger(totalContributions)) throw Error('Incomplete calendar');
+renderTrain(weeks);
 const active = days.filter(day => day.contributionCount > 0).length;
 const sums = weeks.slice(-16).map(w => w.contributionDays.reduce((n,d) => n+d.contributionCount,0));
 const peak = Math.max(1,...sums);

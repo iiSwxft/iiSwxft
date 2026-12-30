@@ -1,18 +1,44 @@
-<img src="./assets/kaizen.png" width="100%" alt="Kaizen — a pixel skyline under a blue moon">
+<img src="./assets/skyline.svg" width="100%" alt="Kaizen under a moonlit skyline. I build Windows apps, browser extensions and MCP servers.">
 
-I build Windows apps, browser extensions, and tools that connect AI clients to the software I use every day.
+### Selected projects
 
-### Selected work
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/iiSwxft/DS-ide-to-web">DS IDE to Web</a></h3>
+Talk to DeepSeek from your editor using your existing browser session. Includes a local OpenAI-compatible API and an MCP server.
+<br><br><code>JavaScript</code> <code>WebExtensions</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/iiSwxft/rustspotify">RustSpotify</a></h3>
+Play local music on Windows, follow synced lyrics, and control Spotify from the same player.
+<br><br><code>Rust</code> <code>Windows</code> <sub>In development</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/iiSwxft/gl-sft1200-mcp">OpenWrt MCP for Opal</a></h3>
+My adaptation of OpenWrt MCP adds experimental support for the GL.iNet GL-SFT1200 travel router.
+<br><br><code>Go</code> <code>OpenWrt</code>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/iiSwxft/ValTrackerFinder">ValTrackerFinder</a></h3>
+Find every Valorant match you shared with another player and see which side you were on.
+<br><br><code>JavaScript</code> <code>Chrome</code>
+</td>
+</tr>
+</table>
 
-**[DS IDE to Web](https://github.com/iiSwxft/DS-ide-to-web)** &nbsp; · &nbsp; `JavaScript`<br>
-Use DeepSeek from your editor through a local OpenAI-compatible API or MCP server.
+<p align="center"><a href="https://github.com/iiSwxft?tab=repositories">Browse all repositories ↗</a></p>
 
-**[RustSpotify](https://github.com/iiSwxft/rustspotify)** &nbsp; · &nbsp; `Rust` &nbsp; · &nbsp; In development<br>
-A Windows player for local music, synced lyrics, and Spotify playback controls.
+### Toolbox
 
-**[OpenWrt MCP for Opal](https://github.com/iiSwxft/gl-sft1200-mcp)** &nbsp; · &nbsp; `Go`<br>
-An adaptation of OpenWrt MCP with experimental support for the GL-SFT1200 travel router.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=rust,go,ts,js,python,nodejs,git,docker,linux,windows&amp;perline=10&amp;theme=dark" width="78%" alt="Rust, Go, TypeScript, JavaScript, Python, Node.js, Git, Docker, Linux and Windows">
+</p>
 
-[Browse all repositories ↗](https://github.com/iiSwxft?tab=repositories)
+### GitHub activity
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub activity over the past year and weekly contributions for the last 16 weeks">
+<img src="./assets/activity.svg" width="100%" alt="GitHub contributions and active days over the last year, plus the last 16 weeks of activity">
+
+<img src="./assets/night-run.svg" width="100%" alt="A pixel train crossing the past year of GitHub contributions. Each column represents one week.">
