@@ -6,25 +6,25 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/iiSwxft/DS-ide-to-web">DS IDE to Web</a></h3>
-Talk to DeepSeek from your editor using your existing browser session. Includes a local OpenAI-compatible API and an MCP server.
+Use DeepSeek in your editor through a local API or MCP server connected to your browser session.
 <br><br><code>JavaScript</code> <code>WebExtensions</code>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/iiSwxft/rustspotify">RustSpotify</a></h3>
-Play local music on Windows, follow synced lyrics, and control Spotify from the same player.
-<br><br><code>Rust</code> <code>Windows</code> <sub>In development</sub>
+<h3><a href="https://github.com/iiSwxft/gl-sft1200-mcp">SFT1200 MCP</a></h3>
+I adapted OpenWrt MCP to add experimental support for the GL.iNet GL-SFT1200 Opal travel router.
+<br><br><code>Go</code> <code>OpenWrt</code>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<h3><a href="https://github.com/iiSwxft/gl-sft1200-mcp">OpenWrt MCP for Opal</a></h3>
-My adaptation of OpenWrt MCP adds experimental support for the GL.iNet GL-SFT1200 travel router.
-<br><br><code>Go</code> <code>OpenWrt</code>
+<h3><a href="https://github.com/jkuoo/moon">Moon</a> <sub>Contributor</sub></h3>
+I built a terminal client for Moon’s desktop coding agent so you can continue the same chat in either app.
+<br><br><code>Rust</code> <code>CLI</code>
 </td>
 <td valign="top">
-<h3><a href="https://github.com/iiSwxft/ValTrackerFinder">ValTrackerFinder</a></h3>
-Find every Valorant match you shared with another player and see which side you were on.
-<br><br><code>JavaScript</code> <code>Chrome</code>
+<h3><a href="https://github.com/ratelimitedsucks/xo">XO</a> <sub>Contributor</sub></h3>
+I redesigned XO’s Windows workspace and fixed the desktop preview so you can see changes before applying them.
+<br><br><code>C++</code> <code>Windows</code>
 </td>
 </tr>
 </table>
